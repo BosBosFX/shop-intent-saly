@@ -27,6 +27,8 @@ Actions: `order`, `cancel`, `track`, `ask_human`, `other`. It is a LoRA fine-tun
 
 **Trained and tested only on synthetic messages.** An AI assistant wrote the patterns. No customer data was used, and results on real customers are unknown.
 
+Code, data, training notebook and Spring Boot API: [github.com/BosBosFX/shop-intent-saly](https://github.com/BosBosFX/shop-intent-saly)
+
 ## Use it with Ollama
 
 Download `shop-intent-saly-Q5_K_M.gguf` and `Modelfile` into one folder. The Modelfile already contains the required prompt.
