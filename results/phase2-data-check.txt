@@ -1,0 +1,20 @@
+train 1400 patterns 400 {'ask_human': 280, 'other': 280, 'order': 280, 'cancel': 280, 'track': 280} per cell {56} tricky 263 typos 546
+validation 200 patterns 100 {'ask_human': 40, 'order': 40, 'track': 40, 'cancel': 40, 'other': 40} per cell {8} tricky 50 typos 76
+test 400 patterns 400 {'cancel': 80, 'ask_human': 80, 'order': 80, 'track': 80, 'other': 80} per cell {16} tricky 100 typos 123
+duplicates: 0
+train/test most similar:
+  78.9 | Good evening, What's your return poliy | Good evening, what's your instgaram | other/other
+  78.3 | السلام عليكم، ابغى واحد | السلام عليكم أين هو الآن؟ | order/track
+  75.0 | سلام عليكم عايز اطلب كوب | السلام عليكم أين هو الآن؟ | order/track
+  74.1 | مرحبا، متى يوصلني الططلب مشكورين | مرحبا وصلني الكوب مكسور | track/ask_human
+train/validation most similar:
+  73.9 | السلام عليكم، لا أريد الرد الآلي، أريد إنساناً | السلام عليكم، لا أريد الأزرق، بل الأسود، سجلوا الطلب | ask_human/order
+  72.7 | مرحباً ما زلت أنتظر | مرحباً، مساء النر | track/other
+  72.5 | يعطيكم العافية، متى يوصلني الطلب | يعطيكم العافية كم باقي على وصول القميص اللي طلبته | track/track
+  72.4 | مساء الخير، عنون المحل فين | مساء الخير، طمني الشحنة فين دلوقتي | other/track
+validation/test most similar:
+  75.7 | صباح الخير مشكورين | بكم المصباح؟ مشكورين | other/other
+  70.6 | سلام عليكم، عطلان من اول يوم | السلام عليكم أين هو الآن؟ | ask_human/track
+  70.6 | السلام عليكم مرحباً مع الشكر | السلام عليكم أين هو الآن؟ | other/track
+  69.4 | السلام عليكم، لا أريد الأزرق، بل الأسود، سجلوا الطلب | السلام عليكم، لم أعد بحاجة إلى القميص، أوقفوا الطلب | order/cancel
+ALL CHECKS PASSED

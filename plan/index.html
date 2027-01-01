@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>shop-intent-saly plan</title>
+<meta name="claude:search" content="Phased project plan and progress tracker for fine-tuning a small Arabic and English shop-message model, from setup to a local API and README. Shows each phase, its tasks, outputs and approval point, with finished work ticked. Black and white with a mint header. Also a roadmap or checklist.">
+<meta name="viewport" content="width=device-width">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0b0d0c);--ink:light-dark(#0b0d0c,#f1f5f2);--soft:light-dark(#555c58,#a9b3ad);--line:light-dark(#d5dad7,#303633);--field:light-dark(#b8f5d0,#123522);--fink:light-dark(#0b0d0c,#b8f5d0);--mint:#b8f5d0}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;line-height:1.1;margin:0}
+h1{font-size:clamp(32px,6vw,52px);overflow-wrap:anywhere}h2{font-size:28px;margin-bottom:20px}h3{font-size:22px}
+p{margin:0;max-width:68ch}code{overflow-wrap:anywhere;font-size:.92em}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}.in{max-width:1240px;margin:auto}
+header{background:var(--field);color:var(--fink)}
+header p{margin-top:14px;font-size:17px}
+#state{font-weight:600}
+#track{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:6px;margin-top:32px}
+#track a{color:inherit;text-decoration:none;font-size:14px;line-height:1.25}
+#track i{display:block;height:44px;border:2px solid currentColor;margin-bottom:8px}
+#track .done i{background:currentColor}
+#track .now i{background:repeating-linear-gradient(135deg,currentColor 0 4px,transparent 4px 10px)}
+a:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.phase{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:16px 48px;padding:28px 0;border-top:2px solid var(--ink)}
+.phase p{margin-top:10px}.soft{color:var(--soft)}
+.tag{display:inline-block;margin-bottom:12px;padding:2px 10px;border:1.5px solid var(--ink);font-size:14px;font-weight:600}
+.done .tag{background:var(--mint);color:#0b0d0c;border-color:var(--mint)}
+.now .tag{background:var(--ink);color:var(--bg)}
+ul{list-style:none;margin:0;padding:0}
+li{position:relative;padding:7px 0 7px 32px;border-bottom:1px solid var(--line)}
+li::before{content:"";position:absolute;left:0;top:11px;width:17px;height:17px;border:2px solid var(--ink)}
+li.ok::before{content:"✓";background:var(--mint);color:#0b0d0c;font:700 13px/13px Inter,sans-serif;text-align:center}
+.gate{font-weight:600}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 48px}
+dl{margin:0;display:grid;grid-template-columns:8em minmax(0,1fr)}dt,dd{margin:0;padding:8px 0;border-top:1px solid var(--line)}dt{font-weight:600}
+@media(max-width:760px){.phase,.two{grid-template-columns:minmax(0,1fr)}#track{grid-template-columns:repeat(3,minmax(0,1fr))}#track i{height:28px}}
+</style></head><body>
+<header class="band"><div class="in">
+<h1>shop-intent-saly</h1>
+<p>A small open model that reads Arabic (including Gulf and Egyptian) and English shop messages and returns JSON with one action. It trains on a free cloud GPU and runs on your laptop's CPU.</p>
+<p id="state"></p>
+<nav id="track" aria-label="Phases"></nav>
+</div></header>
+<main>
+<section class="band"><div class="in"><h2>Phases</h2><div id="list"></div></div></section>
+<section class="band" style="padding-top:0"><div class="in two">
+<div><h2>The five actions</h2><p class="soft" style="margin-bottom:14px">Draft meanings. We settle the unclear cases in phase 2, before creating data. Example output: <code>{"action":"track"}</code></p>
+<dl><dt>order</dt><dd>Wants to buy something or place an order</dd><dt>cancel</dt><dd>Wants to stop an existing order</dd><dt>track</dt><dd>Asks where an order is or when it arrives</dd><dt>ask_human</dt><dd>Asks for a person, or has a problem a person must handle</dd><dt>other</dt><dd>Anything else, such as greetings or opening hours</dd></dl></div>
+<div><h2>Names and rules</h2>
+<dl><dt>Final model</dt><dd><code>BesaFX/shop-intent-saly</code> on Hugging Face</dd><dt>Training</dt><dd>Google Colab first, Kaggle as backup</dd><dt>Data</dt><dd>Synthetic only, never real customer messages</dd><dt>Results</dt><dd>Only numbers we measured, including the bad ones</dd><dt>Test set</dt><dd>Never used for training or for improving the prompt</dd><dt>Publishing</dt><dd>Nothing goes to GitHub or Hugging Face unless you ask</dd><dt>Approval</dt><dd>Work stops after every phase until you say OK</dd></dl></div>
+</div></section>
+</main>
+<script>{
+// To update: change status (done | now | todo) and each task's 1/0, then the note.
+const note='Phase 8: the README and model card are written. Waiting for your review. Nothing is published. Updated 1 January 2027.';
+const phases=[
+{t:'Setup',s:'done',g:'Prepare the laptop and project folder.',k:[[1,'Check hardware and installed tools'],[1,'Create the Python environment and install five packages'],[1,'Create folders and a local Git repository']],o:'.venv, requirements files, project folders',a:'You approved this setup.'},
+{t:'Choose the model',s:'done',g:'Find a small model with good Arabic and a license that lets you publish.',k:[[1,'Read current Hugging Face model pages and licenses'],[1,'Compare Arabic quality, size and CPU fit'],[1,'Suggest two models and recommend one'],[1,'Prove a small fine-tuned test version runs in Ollama']],o:'Short comparison of two models',a:'You chose Qwen3.5 2B, with trust_remote_code=False.'},
+{t:'Create the data',s:'done',g:'Create about 2,000 balanced synthetic messages, 400 per action.',k:[[1,'Agree on rules for unclear messages'],[1,'Write Gulf, Egyptian, standard Arabic, English and mixed messages, with typos'],[1,'Split into about 1,400 train, 200 validation and 400 test'],[1,'Check for duplicates and near-copies across splits'],[1,'Give you 100 test examples to check by hand']],o:'Three data files, a check report and the 100-example sheet',a:'You checked 100 test examples: no corrections.'},
+{t:'Measure the base model',s:'done',g:'Learn how good the model is with only a good prompt, before training.',k:[[1,'Improve the prompt using validation data only'],[1,'Run the test set once with the final prompt'],[1,'Record accuracy, F1 per action and valid JSON rate']],o:'“Before” results and saved predictions',a:'The base model scored 74.5% on the test set.'},
+{t:'Fine-tune with LoRA',s:'done',g:'Teach the model our task by training a small add-on, not the whole model.',k:[[1,'Write the Colab notebook with Transformers, PEFT and TRL'],[1,'Do a very short trial run to catch errors'],[1,'Run the full training and save checkpoints'],[1,'Pick the best checkpoint using validation data']],o:'Notebook, checkpoints and LoRA adapter',a:'You trained it on Colab: 264 updates in 45 minutes. Checkpoint 88 was best.'},
+{t:'Compare before and after',s:'done',g:'See whether training really helped.',k:[[1,'Run the same test set with the same scoring'],[1,'Compare every score, also by language and dialect'],[1,'Show the mistakes and explain the patterns']],o:'Comparison report and list of mistakes',a:'Test accuracy went from 74.5% to 82.3%. You chose to continue; data fixes come in version 2.'},
+{t:'Make it run on your CPU',s:'done',g:'Turn the model into a small, fast file for your laptop.',k:[[1,'Merge the LoRA adapter into the base model'],[1,'Convert to GGUF and create quantized versions'],[1,'Measure accuracy, speed and memory on the i7-11370H']],o:'GGUF files and a CPU results table',a:'You chose Q5: 1.42 GB, about 0.6 seconds per message, 82.0% on the test set.'},
+{t:'Ollama and the API',s:'done',g:'Use the model from a small Java service.',k:[[1,'Install Ollama (you enter the sudo password)'],[1,'Load the GGUF model and check its answers match phase 6'],[1,'Build the Spring Boot and Spring AI API on Java 21'],[1,'Handle bad input, invalid output and Ollama being offline'],[1,'Write unit tests and a test with the real model']],o:'Ollama Modelfile, working API and tests',a:'You installed Ollama, tried the API and confirmed it works.'},
+{t:'README and publishing',s:'now',g:'Explain the project honestly, then publish only if you ask.',k:[[1,'Write the README with real results, limits and the synthetic-data notice'],[1,'Write the Hugging Face model card with license and base-model credit'],[0,'Publish to BesaFX/shop-intent-saly after your clear OK']],o:'README, model card and, if approved, the public model',a:'You approve the text, and separately approve publishing.'}];
+const name={done:'Done',now:'In progress',todo:'Not started'},$=i=>document.getElementById(i);
+$('state').textContent=`${phases.filter(p=>p.s==='done').length} of ${phases.length} phases done. ${note}`;
+$('track').innerHTML=phases.map((p,i)=>`<a href="#phase-${i}" class="${p.s}" aria-label="Phase ${i}, ${p.t}: ${name[p.s]}"><i></i>${p.t}</a>`).join('');
+$('list').innerHTML=phases.map((p,i)=>`<article class="phase ${p.s}" id="phase-${i}"><div><span class="tag">${name[p.s]}</span><h3>Phase ${i}: ${p.t}</h3><p>${p.g}</p><p class="soft">You get: ${p.o}</p></div><div><ul>${p.k.map(([d,x])=>`<li class="${d?'ok':''}">${x}</li>`).join('')}</ul><p class="gate">${p.a}</p></div></article>`).join('');
+}</script></body></html>

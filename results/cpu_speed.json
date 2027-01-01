@@ -1,0 +1,35 @@
+[
+ {
+  "model": "saly-Q8_0",
+  "first_message_seconds": 8.5,
+  "load_seconds": 2.57,
+  "median_seconds": 0.73,
+  "slowest_seconds": 0.82,
+  "tokens_per_second": 20.0,
+  "memory_peak_gb": 2.27,
+  "memory_now_gb": 2.27,
+  "messages": 29
+ },
+ {
+  "model": "saly-Q5_K_M",
+  "first_message_seconds": 4.65,
+  "load_seconds": 1.61,
+  "median_seconds": 0.61,
+  "slowest_seconds": 0.67,
+  "tokens_per_second": 25.3,
+  "memory_peak_gb": 1.68,
+  "memory_now_gb": 1.68,
+  "messages": 29
+ },
+ {
+  "model": "saly-Q4_K_M",
+  "first_message_seconds": 5.64,
+  "load_seconds": 1.87,
+  "median_seconds": 0.52,
+  "slowest_seconds": 0.58,
+  "tokens_per_second": 28.5,
+  "memory_peak_gb": 1.55,
+  "memory_now_gb": 1.55,
+  "messages": 29
+ }
+]

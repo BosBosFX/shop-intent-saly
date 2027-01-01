@@ -1,0 +1,185 @@
+# gulf
+السلام عليكم
+بكم {p}؟
+عندكم {p} لون اسود؟
+متى تفتحون {d}؟
+وين موقع المحل
+تقبلون تابي او تمارا؟
+كم سعر التوصيل لـ{c}
+مشكورين ما قصرتوا
+هل {p} قطن اصلي
+عندكم خصومات هالايام؟
+وش مقاسات {p} الموجودة
+صباح الخير
+توظفون عندكم؟ ابي ارسل سيرتي
+كم يوم ياخذ التوصيل عادة
+وش سياسة الاسترجاع عندكم
+عندكم فرع في {c}؟
+وش الفرق بين {p} الصغير والكبير
+حسابكم بالانستقرام شنو
+!؟؟
+!وصل الطلب، شكرا لكم
+!اذا طلبت وغيرت رايي اقدر الغي؟
+!لو اطلب اليوم متى يوصل تقريبا؟
+!بفكر وارد عليكم
+!اوكي
+!غالي مرة
+!لا ما ابي الغي شي، كنت اختبر الرسايل
+الجو حار اليوم صح؟
+ممكن صور اوضح للمنتج
+كيف اغسل {p} بدون ما يخرب
+غلطان بالرقم اسف
+متى ينزل الموديل الجديد
+عندكم توصيل خارج السعودية
+كل عام وانتم بخير
+منهو صاحب المتجر؟ عندي عرض اعلاني
+هههههه حلوة
+{p} يناسب عمر سنتين؟
+# egy
+مساء الخير
+بكام {p}؟
+عندكو {p} اسود؟
+بتفتحوا يوم {d} الساعة كام
+عنوان المحل فين
+بتقبلوا فودافون كاش؟
+الشحن لـ{c} بكام
+متشكر جدا على ذوقكم
+{p} خامته ايه
+في عروض ولا تخفيضات اليومين دول؟
+ايه المقاسات المتاحة في {p}
+ازيك عامل ايه
+محتاجين حد يشتغل معاكم؟
+التوصيل بياخد كام يوم في العادي
+سياسة الاستبدال عندكم ايه
+ليكم فرع في {c}؟
+ايه الفرق بين المقاسين
+صفحتكم على الفيس اسمها ايه
+!؟
+!الاوردر وصل، تسلم ايديكم
+!لو طلبت ورجعت في كلامي ينفع الغي؟
+!هو لو طلبت النهاردة بيوصل في كام يوم؟
+!هفكر وارد عليك
+!ماشي
+!ده غالي قوي
+!لا مش عايز الغي حاجة، كنت بجرب الشات
+الماتش النهاردة الساعة كام
+ممكن صور تانية للمنتج
+{p} بيتغسل في الغسالة عادي؟
+معلش النمرة غلط
+الموديل الجديد هينزل امتى
+بتشحنوا بره مصر؟
+كل سنة وانتم طيبين
+بعمل تصوير منتجات لو حابين نتعاون
+ههههه ماشي يا عم
+{p} ينفع لطفل خمس سنين؟
+# msa
+مرحباً
+كم سعر {p}؟
+هل يتوفر {p} باللون الأسود؟
+ما أوقات العمل يوم {d}؟
+أين يقع المتجر؟
+هل تقبلون الدفع بالتقسيط؟
+كم تكلفة الشحن إلى {c}؟
+شكراً جزيلاً لكم
+ما المادة المصنوع منها {p}؟
+هل لديكم تخفيضات هذا الأسبوع؟
+ما المقاسات المتوفرة من {p}؟
+مساء النور
+هل لديكم وظائف شاغرة؟
+كم يستغرق التوصيل في العادة؟
+ما سياسة الإرجاع لديكم؟
+هل لكم فرع في {c}؟
+ما الفرق بين النوعين؟
+ما عنوان حسابكم على إنستغرام؟
+!؟؟؟
+!وصلني الطلب، بارك الله فيكم
+!إذا طلبت ثم غيرت رأيي، هل يُسمح بالإلغاء؟
+!لو طلبت اليوم فكم يوماً يحتاج التوصيل؟
+!سأفكر في الأمر وأعود إليكم
+!حسناً
+!هذا باهظ الثمن
+!لا أريد إلغاء أي شيء، كنت أجرب المحادثة
+كيف حال الطقس عندكم؟
+هل لديكم صور أوضح للمنتج؟
+كيف أعتني بـ{p} وأغسله؟
+عذراً، أرسلت الرسالة إلى الرقم الخطأ
+متى يصدر الطراز الجديد؟
+هل تشحنون إلى خارج البلاد؟
+عيدكم مبارك
+أقدم خدمات تسويق، هل يهمكم التعاون؟
+نكتة جميلة
+هل يناسب {p} طفلاً عمره خمس سنوات؟
+# en
+Hello
+How much is {p}?
+Do you have {p} in black?
+What time do you open on {d}
+Where is your shop located
+Do you accept Apple Pay
+How much is shipping to {c}
+Thank you so much
+Is {p} real cotton
+Any discounts this week?
+Which sizes does {p} come in
+good morning
+Are you hiring at the moment
+How many days does delivery usually take
+What's your return policy
+Do you have a branch in {c}
+What's the difference between the two models
+What's your instagram
+!??
+!got my order, thanks!
+!if I order and change my mind, can I cancel?
+!if I ordered today how long would delivery take?
+!let me think and get back to you
+!ok
+!that's expensive
+!no I don't want to cancel anything, just testing the chat
+Did you watch the match last night
+Can you share clearer photos of the product
+How do I wash {p}
+sorry wrong number
+When does the new model come out
+Do you ship internationally
+Happy new year to your team
+I run a marketing agency, want to collaborate?
+lol nice one
+Would {p} suit a five year old
+# mix
+hi السلام عليكم
+how much {p}؟
+عندكم {ep} in black?
+bkam {ep}
+open يوم {d} الساعة كام
+location المحل فين
+btes2balo visa wala cash bas
+shipping لـ{c} كم سعره
+thank you ما قصرتوا
+{ep} qotn wala polyester
+fe sale اليومين دول؟
+available sizes ايش في {p}
+sabah el kheir
+fe wazayef 3andoko?
+delivery عادة كم يوم ياخذ
+return policy حقتكم وش هي
+3andoko branch fe {ec}
+ايه ال difference بين الاتنين
+!؟ hello
+!order وصل thanks تسلموا
+!law talabt w ghayart ra2yy a2dar alghy?
+!if طلبت اليوم كم يوم ال delivery تقريبا؟
+!hafakar w arod 3alek
+!ok تمام
+!da ghaly awy
+!no cancel، كنت just testing الشات
+el match emta el naharda
+photos اوضح للمنتج ممكن؟
+wash {p} في الغسالة عادي؟
+sorry الرقم غلط
+new model متى ينزل
+international shipping عندكم ولا داخل البلد بس
+eid mubarak عليكم
+marketing agency وحابين collaboration معاكم
+hahaha حلوة
+{ep} suitable لطفل عمره سنتين؟

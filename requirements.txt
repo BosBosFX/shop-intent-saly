@@ -1,0 +1,5 @@
+huggingface_hub
+datasets
+scikit-learn
+rapidfuzz
+pytest

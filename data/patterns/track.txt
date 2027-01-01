@@ -1,0 +1,185 @@
+# gulf
+وين طلبي؟
+وين وصل طلب رقم {n}
+متى يوصلني الطلب
+طلبي من {d} وللحين ما وصل
+المندوب متى يجي بالضبط
+ابي رقم التتبع حق الشحنة
+انشحن طلبي ولا باقي
+كم باقي على وصول {p} اللي طلبته
+طمنوني على الطلبية وين صارت
+وش حالة الطلب {n}
+الشحنة وصلت {c} ولا للحين
+رابط التتبع ما يتحدث، وين الشحنة الحين
+طلعت الطلبية من المستودع؟
+السايق قريب مني ولا بعيد
+تأخر الطلب وش السالفة وين هو
+يوصل اليوم ولا باجر؟
+قلتوا بيوصل {d} وما شفت شي، وين هو
+طلبت قبل اسبوع وين البضاعة
+!وينه؟
+!للحين انتظر
+!وين طلبي؟ اذا بيتأخر الغوه
+!لا تلغون الطلب بس قولوا لي وين وصل
+!مو طالب شي جديد، ابي اعرف طلبي القديم متى يجي
+!في اخبار عن اغراضي؟
+!لو ما وصل {d} بلغيه، وين صار الحين
+!اطلع من البيت ولا انتظر المندوب؟
+ابي استعلم عن شحنتي
+اي شركة توصيل معها طلبي وكم رقم البوليصة
+جاني رسالة ان الطلب بالطريق، كم ساعة يبيله
+طلب ام محمد وين واصل
+شيكوا لي على {n} لو سمحتوا
+هل تم تسليم الطلب لشركة الشحن
+ابي موعد التسليم المتوقع لطلبيتي
+{p} اللي شريته منكم متى بيكون عندي
+تحديث عن الطلب لو سمحت
+باقي قيد التجهيز ولا تحرك؟
+# egy
+فين الاوردر بتاعي
+الاوردر رقم {n} وصل لحد فين
+الطلب هيوصل امتى
+طالب من يوم {d} ولسه ماجاش
+المندوب جاي الساعة كام
+ابعتلي رقم التتبع لو سمحت
+الاوردر اتشحن ولا لسه
+فاضل قد ايه على {p} اللي طلبته
+طمني الشحنة فين دلوقتي
+ايه حالة اوردر {n}
+الحاجة وصلت {c} ولا لسه في الطريق
+لينك التتبع واقف من امبارح، الشحنة راحت فين
+خرج من المخزن ولا لأ
+الطيار قرب ولا لسه بعيد
+اتأخر قوي، هو فين كده
+هييجي النهاردة ولا بكرة
+قلتولي هيوصل {d} ومحدش جه
+بقالي اسبوع مستني الاوردر
+!هو فين؟
+!لسه مستنية
+!الاوردر فين؟ لو هيتأخر الغيه
+!ماتلغيش حاجة، بس قولي وصل فين
+!مش عايز اطلب جديد، عايز اعرف القديم هييجي امتى
+!مفيش اخبار عن حاجتي؟
+!لو ماوصلش {d} هلغيه، هو فين دلوقتي
+!انزل ولا استنى المندوب في البيت؟
+عايزة استفسر عن مكان شحنتي
+مع انهي شركة شحن الاوردر بتاعي
+جالي رسالة انه خرج للتسليم، قدامه كام ساعة
+اوردر مدام نجلاء وصل لفين
+بصلي على {n} كده وصل ولا ايه
+سلمتوه لشركة الشحن ولا لسه عندكم
+معاد التسليم المتوقع لاوردري امتى
+{p} اللي اشتريته هيبقى عندي امتى
+اي تحديث على الاوردر؟
+لسه بيتجهز ولا اتحرك
+# msa
+أين طلبي؟
+أين وصل الطلب رقم {n}؟
+متى سيصل طلبي؟
+طلبت يوم {d} ولم يصلني شيء حتى الآن
+في أي ساعة سيأتي المندوب؟
+أرجو تزويدي برقم تتبع الشحنة
+هل تم شحن طلبي أم ليس بعد؟
+كم تبقى من الوقت على وصول {p} الذي طلبته؟
+ما حالة الطلب {n}؟
+هل وصلت الشحنة إلى {c}؟
+رابط التتبع لا يعمل، أين شحنتي الآن؟
+هل غادرت الطلبية المستودع؟
+تأخر طلبي كثيراً، أين هو؟
+هل سيصل اليوم أم غداً؟
+وعدتموني بالتسليم يوم {d} ولم يأتِ أحد
+مضى أسبوع وأنا أنتظر الشحنة
+!أين هو الآن؟
+!ما زلت أنتظر
+!أين طلبي؟ إن كان سيتأخر فألغوه
+!لا تلغوا الطلب، أخبروني فقط أين وصل
+!لا أريد طلباً جديداً، أسأل عن موعد وصول طلبي القديم
+!هل من أخبار عن أغراضي؟
+!إذا لم يصل يوم {d} فسألغيه، أين هو؟
+!هل أبقى في المنزل بانتظار المندوب اليوم؟
+أود الاستعلام عن شحنتي
+ما اسم شركة الشحن التي تنقل طلبي؟
+وصلتني رسالة بأن الطلب خرج للتوصيل، كم سيستغرق؟
+أريد معرفة مكان الطلب المسجل باسم خالد
+يرجى التحقق من موقع الشحنة {n}
+هل سُلّم طلبي إلى شركة التوصيل؟
+ما الموعد المتوقع لاستلام طلبيتي؟
+متى يكون {p} الذي اشتريته عندي؟
+أرجو تحديثي بشأن الطلب
+هل الطلب قيد التجهيز أم تحرك فعلاً؟
+كيف أتابع طلبي الذي دفعت ثمنه أمس؟
+لماذا لم يصل {p} بعد؟
+# en
+Where is my order?
+Where's order {n} right now
+When will my package arrive
+I ordered on {d} and still nothing
+What time is the driver coming
+Can you send me the tracking number
+Has my order shipped yet
+How much longer for {p} I ordered
+What's the status of {n}
+Did the shipment reach {c} yet
+Tracking link hasn't updated since yesterday, where's my parcel
+Has it left the warehouse
+It's really late, where is it
+Will it be here today or tomorrow
+You said {d} but nobody came
+Been waiting a week for my delivery
+!where is it?
+!still waiting...
+!Where is my order? If it's late, cancel it
+!don't cancel anything, just tell me where it is
+!not placing a new order, just asking when the old one gets here
+!any news about my stuff?
+!if it's not here by {d} I'll cancel. where is it now
+!should I stay home for the driver today?
+I'd like to check on my shipment
+Which courier has my order
+Got a text that it's out for delivery, how many hours
+Order for Mona, where has it got to
+Please look up {n} and tell me its location
+Did you hand my parcel to the shipping company
+Estimated delivery date for my order please
+When will I have {p} I bought from you
+Any update on my order
+Is it still being packed or on the way
+How can I follow the order I paid for yesterday
+Why hasn't {p} arrived
+# mix
+وين my order؟
+where is طلبي رقم {n}
+fen el order beta3y
+wain talabi
+متى ال delivery لطلبي
+talabt youm {d} w lesa magash
+send me رقم التتبع pls
+ال order اتشحن ولا not yet
+status الطلب {n} ايش
+emta haywsal {ep} elly talabto
+ال tracking link واقف، وين الشحنة
+el mandoob gay emta
+shipment وصل {c} ولا لسه
+is it يوصل اليوم or tomorrow
+late جدا، where is it الحين
+ba2aly esboo3 mestanny el order
+you said {d} وما جا احد
+any update عن طلبي
+!وينه now
+!lesa mestany
+!wain el talab? if late الغوه
+!don't cancel بس قولي وصل فين
+!not new order، اسأل عن القديم متى يجي
+!fe akhbar 3an my stuff?
+!law mawaselsh {d} hal3'eeh, howa feen
+!stay home ولا المندوب مطول؟
+which courier معاه طلبي
+out for delivery من الصبح، كم ساعة باقي
+check {n} لو سمحت وين وصل
+abi raqam el tracking
+estimated date للتسليم حق طلبيتي؟
+{ep} اللي اشتريته when will I get it
+still packing ولا طلع من المستودع
+order باسم Mona وصل فين
+driver قريب مني ولا بعيد
+el sho7na etsalemet le sherket el sha7n?

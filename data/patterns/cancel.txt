@@ -1,0 +1,185 @@
+# gulf
+ابغى الغي الطلب رقم {n}
+الغوا طلبي لو سمحتوا
+كنسل الاوردر الله يعافيك
+ما عاد ابي {p} وقفوا الطلب
+لا ترسلون الطلب خلاص غيرت رايي
+هونت عن الشراء شيلوا طلبي
+طلبت بالغلط ابي الغيه قبل لا ينشحن
+وقف طلب {n} لا يطلع من المستودع
+لقيته ارخص بمكان ثاني كنسلوا طلبي
+بلغوا المندوب لا يجي، ما ابي الطلب
+الطلب مكرر مرتين الغوا واحد منهم
+سحبت على الطلب، لا تجهزونه
+ابي اتراجع عن طلب امس
+امسحوا الطلب اللي سويته قبل شوي
+تأخرتوا وايد ما ابيه خلاص
+ولدي طلب من جوالي بدون علمي الغوه
+عندي ظرف وما اقدر استلم، الغي طلبيتي
+ابطلت، رجعوا الطلب من السيستم لا يتشحن
+!خلاص ما ابيه
+!كنت بسأل وينه بس انسوا الموضوع والغوه
+!لا تتعبون عمركم وتوصلونه
+!مو لازم الطلب الحين، شيلوه
+!ابي اطلب غيره بعدين، الحين بس الغوا هذا
+!لو سمحت طلب {p} ما له داعي وقفوه
+!غيرت رايي
+!اللي طلبته {d}، انسوه
+احذفوا طلبيتي رقم {n} نهائيا
+سافرت من {c} ما يمديني استلم الغوا الشحنة
+كيف اكنسل طلبي؟ ابي اكنسله الحين
+طلب {n} الغاء
+مابي اكمل الطلب اللي مسوينه باسمي
+زوجتي اشترت نفسه، فالغوا حقي
+ارجو ايقاف توصيل طلبي ما احتاجه
+تكفون الغوه قبل لا يطلع المندوب
+الغاء لو سمحت، الطلب باسم ابو فهد
+صرفوا النظر عن طلبي
+# egy
+عايز الغي الاوردر رقم {n}
+الغيلي الطلب لو سمحت
+كنسل الاوردر بتاعي
+مش عايز {p} خلاص وقفوا الاوردر
+ماتبعتوش الاوردر انا غيرت رأيي
+طلبت بالغلط، الغيه قبل ما يتشحن
+لقيته ارخص بره، الغوا بتاعي
+قول للمندوب مايجيش مش هستلم
+الاوردر اتسجل مرتين شيل واحد
+رجعت في كلامي مش هشتري، امسح الطلب
+ابني طلب من الموبايل من ورايا، الغوه
+اتأخرتوا قوي ومش عايزه تاني
+عايزة اوقف اوردر امبارح
+انا مسافر ومش هعرف استلم، الغي الشحنة
+الاوردر {n} مش لازمني
+شيل الاوردر اللي عملته من شوية
+ازاي الغي الاوردر؟ عايز الغيه دلوقتي
+بلاش تجهزوا طلبي
+!خلاص مش عايزه
+!كنت هسأل هو فين بس خلاص الغيه وريحني
+!ماتتعبوش نفسكم وتوصلوه
+!هبقى اطلب حاجة تانية بعدين، دلوقتي الغي ده بس
+!اللي طلبته يوم {d} انساه
+!غيرت رأيي
+!مالوش لزوم الاوردر ده
+!بصراحة ندمت اني طلبت، وقفه
+جوزي جاب واحد زيه، فالغوا بتاعنا
+اوردر {n} الغاء من فضلك
+مش هكمل في الشراء اللي عملته، الغيه من السيستم
+الحقوا الغوه قبل ما يخرج من المخزن
+الاوردر باسم مدام سهير يتلغي
+سيبك من الطلب بتاعي انا مش محتاجه
+عايزك تكنسل {p} اللي طلبته
+الظروف اتغيرت ومش هقدر ادفع، الغوا الاوردر
+وقفلي توصيل {c} مش عايز الحاجة
+احذف طلبي خالص
+# msa
+أريد إلغاء الطلب رقم {n}
+يرجى إلغاء طلبي
+لم أعد بحاجة إلى {p}، أوقفوا الطلب
+لا ترسلوا الطلب، فقد غيرت رأيي
+طلبت المنتج بالخطأ وأرغب في إلغائه قبل الشحن
+وجدت سعراً أفضل في متجر آخر، ألغوا طلبي
+أبلغوا المندوب ألا يأتي، فلن أستلم الشحنة
+تم تسجيل الطلب مرتين، احذفوا أحدهما
+أود التراجع عن طلب الأمس
+طلب ابني من هاتفي دون علمي، أرجو إلغاءه
+تأخر التوصيل كثيراً ولم أعد أريد المنتج
+سأسافر ولن أتمكن من الاستلام، ألغوا الشحنة
+كيف ألغي طلبي؟ أريد إلغاءه الآن
+أرجو إيقاف تجهيز الطلبية {n}
+إلغاء الطلب المسجل باسم سارة من فضلكم
+احذفوا الطلب الذي أنشأته قبل قليل
+!لم أعد أريده
+!كنت سأسأل عن مكانه، لكن ألغوه وانتهى الأمر
+!لا داعي لتوصيله
+!سأطلب شيئاً آخر لاحقاً، أما هذا فألغوه
+!لقد غيرت رأيي
+!ما طلبته يوم {d} لم يعد لازماً
+!ندمت على هذا الطلب، أوقفوه
+!اعتبروا طلبي كأنه لم يكن
+اشترى زوجي المنتج نفسه، لذا ألغوا طلبي
+لا أستطيع الدفع حالياً، فأرجو إلغاء الطلبية
+أسرعوا بإلغائه قبل خروجه من المستودع
+لا أرغب في إكمال عملية الشراء التي سجلتها
+أوقفوا التوصيل إلى {c}، لا أحتاج الطلب
+أطلب منكم سحب طلبي من النظام
+الطلب {n}: إلغاء
+قررت عدم شراء {p} الذي طلبته
+أعتذر، لن أكمل الطلب
+هل يمكن إيقاف طلبيتي؟ لا أريدها
+أنسحب من الطلب رقم {n}
+تخلوا عن شحن {p}، فقد ألغيت الفكرة
+# en
+I want to cancel order {n}
+Please cancel my order
+Don't ship it, I changed my mind
+I no longer need {p}, stop the order
+Ordered by accident, cancel it before it ships
+Found it cheaper elsewhere so cancel mine
+Tell the driver not to come, I won't accept the package
+My order went through twice, remove one of them
+I'd like to withdraw the order I made yesterday
+My kid ordered from my phone, please cancel
+You took too long, I don't want it any more
+I'm travelling and can't receive it, cancel the shipment
+How do I cancel my order? I want to do it now
+Order {n} - cancel
+Delete the order I just made
+Please stop preparing my package
+Call off the delivery to {c}
+Cancellation request for the order under Sara
+!never mind, don't want it
+!was going to ask where it is but just cancel it
+!don't bother delivering it
+!I'll order something else later, for now scrap this one
+!changed my mind
+!forget what I ordered on {d}
+!I regret this purchase, stop it please
+!pretend I never ordered
+My husband already bought one, so cancel ours
+I can't afford it right now, pls cancel the order
+quick, cancel before it leaves the warehouse
+I won't be going through with the purchase I placed
+Take my order out of your system
+void order {n}
+I decided against {p} that I ordered
+Could you please undo my order
+kill the order, not interested anymore
+Is it too late to cancel? please cancel {n}
+# mix
+cancel الطلب رقم {n} please
+عايز اعمل cancel للاوردر
+abgha alghy el talab {n}
+3ayez alghy el order
+مش عايز {ep} خلاص stop the order
+don't ship الطلب غيرت رايي
+ordered بالغلط، الغوه before shipping
+لقيته cheaper بمكان ثاني cancel حقي
+2ol lel mandoob mayegeesh mesh hastelem
+order {n} الغاء pls
+my order duplicated، شيلوا واحد
+ابي cancellation لطلب امس
+delete ال order اللي سويته now
+et2akharto awy mesh 3ayzo khalas
+my son طلب من جوالي، cancel it
+i'm travelling وما اقدر استلم الغوا shipment
+how to cancel؟ ابي الغيه الحين
+mabi {ep} wagfo el talab
+!khalas ma abeeh
+!غيرت my mind
+!kont has2al howa feen bas khalas elgheeh
+!no need توصلونه
+!later هطلب حاجة تانية، بس ده cancel
+!forget الطلب حق {d}
+!nedemt eny talabt, wa2afo
+!مو لازم الطلب now، remove it
+goozy gab wa7ed zayo, elgho bta3na
+can't pay دلوقتي، الغي الاوردر
+bsor3a cancel قبل ما يخرج من ال warehouse
+stop delivery على {c} مش محتاجه
+order باسم Sara يتلغي please
+ghayart rayi la tersloon el talab
+undo الطلب لو سمحت
+remove طلبي من ال system
+مش هكمل ال purchase، كنسله
+is it too late الغي {n}؟ الغيه please

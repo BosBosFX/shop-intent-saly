@@ -1,0 +1,185 @@
+# gulf
+ابي اكلم موظف
+حولني على خدمة العملاء
+وصلني {p} مكسور
+ابي استرجع فلوسي
+ارسلتوا لي المقاس الغلط
+انخصم المبلغ من بطاقتي مرتين
+ابي ابدل {p} بلون ثاني
+خلوا احد يتصل علي ضروري
+عندي شكوى على المندوب
+المنتج مو نفس اللي بالصورة
+ناقص قطعة من طلبي {n}
+ابي اغير عنوان التوصيل الى {c}
+مسؤول الفرع موجود؟ ابي اتفاهم معه
+مكتوب تم التسليم وانا ما استلمت شي
+دفعت والطلب ما تسجل عندكم
+ابي ارجع {p} ما ناسبني
+ما ابي اكلم روبوت، ابي انسان
+عطوني رقم جوال مدير المتجر
+!الغي طلبي وخلني اكلم موظف
+!مو فاهم علي، في احد حقيقي هنا؟
+!وصل الطلب بس الكرتون مفتوح ومبين مستخدم
+!غيروا مقاس طلبي للاكبر قبل لا ينشحن
+!وين طلبي؟ لا عطني موظف احسن
+!خربان من اول يوم
+!ثالث مرة اراسلكم ومحد حل مشكلتي
+!ابي اضيف قطعة على طلبي {n} اللي ما انشحن
+المندوب تكلم معي باسلوب سيء
+الكوبون ما خصم لي وانا دفعت كامل، عوضوني
+{p} طلع فيه قماش مشقوق
+صار لي اسبوعين انتظر الاسترجاع البنكي
+ابي فاتورة ضريبية باسم شركتي لطلب {n}
+موظفكم وعدني يتصل وما اتصل
+استلمت طلب شخص ثاني بالغلط
+الجهاز ما يشتغل وابي الضمان
+كلموني واتساب صوت احتاج مساعدة شخص
+ابي اتواصل مع المشرف
+# egy
+عايز اكلم حد من خدمة العملاء
+حولني لموظف لو سمحت
+{p} جالي مكسور
+عايز فلوسي ترجع
+بعتولي مقاس غلط
+الفلوس اتسحبت من الفيزا مرتين
+عايزة ابدل {p} بلون تاني
+خلي حد يكلمني ضروري
+عندي شكوى من المندوب
+المنتج مش زي الصورة خالص
+في حاجة ناقصة من اوردر {n}
+عايز اغير عنوان التوصيل لـ{c}
+المدير موجود؟ عايز اتكلم معاه
+مكتوب اتسلم وانا ماستلمتش حاجة
+دفعت والاوردر مش ظاهر عندكم
+عايز ارجع {p} مش عاجبني
+مش عايز ارد على ماكينة، عايز بني ادم
+ابعتولي رقم المسؤول
+!الغي الاوردر ووصلني بموظف
+!انت مش فاهمني، في حد حقيقي؟
+!الاوردر وصل بس العلبة مفتوحة وشكلها مستعمل
+!غيرولي المقاس في الاوردر لاكبر واحد
+!الاوردر فين؟ ولا اقولك هاتلي موظف
+!عطلان من اول يوم
+!تالت مرة ابعتلكم ومحدش حل حاجة
+!عايز ازود حاجة على اوردر {n} اللي لسه ماخرجش
+المندوب زعقلي وكان قليل الذوق
+كود الخصم مانزلش ودفعت المبلغ كامل، رجعولي الفرق
+{p} طلع فيها قطع في القماش
+مستني الريفند من اسبوعين
+محتاج فاتورة ضريبية باسم الشركة لاوردر {n}
+الموظف قال هيكلمني وماكلمنيش
+استلمت حاجة حد تاني بالغلط
+الجهاز مش شغال وعايز استخدم الضمان
+محتاج مساعدة من شخص مش رد الي
+وصلوني بالمشرف
+# msa
+أريد التحدث مع موظف
+حوّلوني إلى خدمة العملاء
+وصلني {p} مكسوراً
+أريد استرداد أموالي
+أرسلتم لي مقاساً خاطئاً
+خُصم المبلغ من بطاقتي مرتين
+أرغب في استبدال {p} بلون آخر
+أرجو أن يتصل بي أحد في أقرب وقت
+لدي شكوى بخصوص المندوب
+المنتج لا يشبه الصورة إطلاقاً
+هناك قطعة ناقصة في الطلب {n}
+أريد تغيير عنوان التوصيل إلى {c}
+هل يمكنني مقابلة المدير المسؤول؟
+تظهر الحالة تم التسليم لكنني لم أستلم شيئاً
+دفعت الثمن ولم يُسجَّل الطلب لديكم
+أود إرجاع {p} لأنه لم يناسبني
+لا أريد الرد الآلي، أريد إنساناً
+زودوني برقم هاتف المشرف
+!ألغوا طلبي ودعوني أتحدث مع شخص
+!أنت لا تفهمني، هل يوجد أحد حقيقي هنا؟
+!وصل الطلب لكن العلبة مفتوحة ويبدو أنه مستعمل
+!غيّروا مقاس القطعة في طلبي إلى الأكبر
+!أين طلبي؟ بل أفضل أن أكلم موظفاً
+!تعطل من اليوم الأول
+!هذه المرة الثالثة التي أراسلكم ولم تُحل المشكلة
+!أريد إضافة قطعة إلى طلبي {n} الذي لم يُشحن
+تعامل معي مندوبكم بأسلوب غير لائق
+لم يُطبق رمز الخصم ودفعت كامل المبلغ، أريد الفرق
+وجدت تمزقاً في {p}
+أنتظر إعادة المبلغ إلى حسابي منذ أسبوعين
+أحتاج فاتورة ضريبية باسم شركتي للطلب {n}
+وعدني الموظف باتصال ولم يتصل
+استلمت طلباً يخص شخصاً آخر
+الجهاز لا يعمل وأريد تفعيل الضمان
+أحتاج إلى مساعدة بشرية من فضلكم
+أرغب في تصعيد مشكلتي إلى الإدارة
+# en
+I want to talk to a real person
+Transfer me to customer service
+{p} arrived broken
+I want a refund
+You sent me the wrong size
+My card was charged twice
+I'd like to exchange {p} for another color
+Can someone call me asap
+I have a complaint about the driver
+The product looks nothing like the photo
+There's an item missing from order {n}
+Change the delivery address to {c}
+Is the manager around? need to speak with him
+It says delivered but I never got anything
+I paid but there is no order showing
+I want to return {p}, it doesn't fit
+no more bot replies, give me a human
+What's the supervisor's phone number
+!Cancel my order and let me talk to someone
+!you don't understand me, is anybody real there?
+!it came but the box was open and it looks used
+!change the size in my order to XL
+!where's my order? actually just get me an agent
+!stopped working on day one
+!third time I'm messaging and nobody fixed this
+!add one more item to my order {n} before it ships
+Your delivery guy was very rude to me
+Promo code wasn't applied and I paid full price, give me back the difference
+There is a tear in {p}
+Been two weeks and the money isn't back in my account
+I need a tax invoice in my company name for {n}
+Your agent promised to call me and never did
+I received somebody else's parcel
+The device won't turn on, I want to use the warranty
+Need help from a person please
+Escalate my issue to management
+# mix
+ابي اكلم agent
+3ayez akalem 7ad men customer service
+{ep} وصل broken
+ابي refund لفلوسي
+sent me المقاس الغلط
+my card انخصم منها مرتين
+exchange {p} بلون ثاني ممكن؟
+call me ضروري
+3andy shakwa 3ala el driver
+product مو نفس الصورة
+item ناقص من order {n}
+3ayez aghayar el address le {ec}
+el modeer mawgood? 3ayez akalmo
+it says delivered وانا ما استلمت شي
+dafa3t w el order mesh zaher
+return {ep} ما ناسبني
+no bot please، ابي انسان
+مين ال supervisor وكيف اكلمه
+!cancel الطلب وخلني اكلم someone
+!enta mesh fahemny, fe 7ad real?
+!box مفتوح والمنتج شكله used
+!change المقاس في طلبي الى XL
+!where is طلبي؟ لا عطني موظف
+!not working من اول يوم
+!third time اراسلكم ومحد رد حل
+!3ayez azawed 7aga 3ala order {n} abl ma yetshe7en
+el mandoob kan rude awy ma3aya
+promo code ما اشتغل ودفعت full price رجعوا الفرق
+{ep} فيه قطع في القماش
+mestanny el refund men esbo3een
+tax invoice باسم الشركة لطلب {n} please
+employee وعدني يتصل and never did
+wrong parcel، هذا طلب شخص ثاني
+el gehaz mesh shaghal, 3ayez el warranty
+need مساعدة من شخص حقيقي
+escalate المشكلة للادارة لو سمحت

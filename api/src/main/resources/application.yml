@@ -1,0 +1,22 @@
+server:
+  address: 127.0.0.1        # only this computer: the API has no login
+  port: 8080
+
+shop-intent:
+  warm-up: true             # load the model at startup, so the first customer does not wait
+
+spring:
+  ai:
+    ollama:
+      base-url: ${OLLAMA_URL:http://127.0.0.1:11434}
+      chat:
+        model: ${OLLAMA_MODEL:shop-intent-saly}
+    retry:
+      max-attempts: 0       # extra tries after a failure. The default (10, with growing waits) could block for minutes
+  http:
+    clients:
+      connect-timeout: 2s
+      read-timeout: 30s     # long enough for the first message, which also loads the model
+  mvc:
+    problemdetails:
+      enabled: true

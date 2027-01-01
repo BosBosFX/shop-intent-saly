@@ -1,0 +1,79 @@
+{
+ "model": "saly-run1-q8",
+ "prompt": "c_rules_examples.txt",
+ "split": "test",
+ "count": 400,
+ "accuracy": 0.8225,
+ "macro_f1": 0.8228,
+ "valid_json_rate": 1.0,
+ "f1": {
+  "order": 0.8734,
+  "cancel": 0.775,
+  "track": 0.8366,
+  "ask_human": 0.8193,
+  "other": 0.8098
+ },
+ "accuracy_by_language": {
+  "gulf": 0.8125,
+  "egy": 0.825,
+  "msa": 0.9,
+  "en": 0.95,
+  "mix": 0.625
+ },
+ "accuracy_tricky": 0.73,
+ "accuracy_normal": 0.8533,
+ "confusion_rows_true_cols_predicted": {
+  "labels": [
+   "order",
+   "cancel",
+   "track",
+   "ask_human",
+   "other",
+   "INVALID"
+  ],
+  "matrix": [
+   [
+    69,
+    2,
+    2,
+    4,
+    3,
+    0
+   ],
+   [
+    2,
+    62,
+    3,
+    10,
+    3,
+    0
+   ],
+   [
+    2,
+    8,
+    64,
+    0,
+    6,
+    0
+   ],
+   [
+    1,
+    4,
+    2,
+    68,
+    5,
+    0
+   ],
+   [
+    4,
+    4,
+    2,
+    4,
+    66,
+    0
+   ]
+  ]
+ },
+ "median_seconds": 0.751,
+ "total_seconds": 305
+}

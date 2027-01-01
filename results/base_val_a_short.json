@@ -1,0 +1,79 @@
+{
+ "model": "qwen35-2b-base-q8",
+ "prompt": "a_short.txt",
+ "split": "validation",
+ "count": 200,
+ "accuracy": 0.51,
+ "macro_f1": 0.5037,
+ "valid_json_rate": 1.0,
+ "f1": {
+  "order": 0.6441,
+  "cancel": 0.6667,
+  "track": 0.1395,
+  "ask_human": 0.443,
+  "other": 0.625
+ },
+ "accuracy_by_language": {
+  "gulf": 0.375,
+  "egy": 0.425,
+  "msa": 0.575,
+  "en": 0.675,
+  "mix": 0.5
+ },
+ "accuracy_tricky": 0.5,
+ "accuracy_normal": 0.5133,
+ "confusion_rows_true_cols_predicted": {
+  "labels": [
+   "order",
+   "cancel",
+   "track",
+   "ask_human",
+   "other",
+   "INVALID"
+  ],
+  "matrix": [
+   [
+    19,
+    0,
+    0,
+    19,
+    2,
+    0
+   ],
+   [
+    0,
+    20,
+    0,
+    16,
+    4,
+    0
+   ],
+   [
+    0,
+    0,
+    3,
+    33,
+    4,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    35,
+    5,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    15,
+    25,
+    0
+   ]
+  ]
+ },
+ "median_seconds": 0.732,
+ "total_seconds": 145
+}

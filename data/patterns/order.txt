@@ -1,0 +1,185 @@
+# gulf
+ابغى اطلب {p}
+ابي {p} مقاس لارج لو سمحت
+احجزوا لي {p} وبمركم العصر استلمه
+سوّ لي طلب جديد {p} والتوصيل {c}
+حطه لي في السلة وكمل الطلب
+خلاص عجبني ابي آخذه
+كيف ادفع؟ ابي اشتري {p} الحين
+عطني حبتين من {p}
+ودي بـ{p} هدية لاختي جهزوه لي
+اعتمد الطلب الله يعافيك وارسل لي رابط الدفع
+نفس طلبي اللي قبل عيدوه لي
+ابي ثنتين وحدة سودا ووحدة بيضا
+تم اتفقنا ارسلوه على {c}
+آخذ {p} والدفع عند الاستلام
+محتاج {p} ضروري قبل {d} سجلوا طلبي
+طرش لي {p} على عنوان البيت
+بشتري منكم {p} كم حبة باقي؟ احجز وحدة
+موافق على السعر توكلوا على الله
+!ابغى واحد
+!ايه هذا اللي في الصورة ابيه
+!كم سعره؟ مو مهم خلاص ابي ثلاث حبات
+!الغيت طلبي بالغلط ابي اطلبه من جديد
+!لو طلبت الحين يوصل {d}؟ اوكي اطلبوه لي
+!مثل حق صديقتي ابي مثله بالضبط
+!ما ابي الازرق عطوني الاسود واطلبوه
+!غالي شوي بس يستاهل، نزلوه باسمي
+سجل عندك {p} عدد اربع باسم ام خالد
+ابغاه مغلف تغليف هدايا واطلبه الحين
+وصلني طلبي الاول وعجبني ابي ازيد {p} طلب ثاني
+جهز لي كرتون كامل من {p} للمحل
+اشتركت بالعرض، ابي العرض حق القطعتين
+متى ما توفر المقاس اطلبه لي على طول
+اختي تبي {p} بعد، حطوا لها طلب
+خذ الطلب: {p} توصيل {c} كاش
+يالله ناخذ الكبير احسن من الصغير
+ابي اكمل عملية الشراء وش الخطوة الجاية
+# egy
+عايز اطلب {p}
+عايزة {p} مقاس ميديم من فضلك
+هاخد {p} والدفع عند الاستلام
+اعملي اوردر بـ{p} على {c}
+ممكن تحجزلي {p} لحد بكرة وهاجي استلمه
+انا قررت خلاص هشتريه
+ابعتلي اتنين من {p} على نفس العنوان
+كرر الاوردر اللي فات زي ما هو
+نفسي في {p} من زمان، اطلبهولي
+ضيفلي {p} في العربة وخلص الاوردر
+هات واحد اسود وواحد كحلي
+تمام السعر مناسب ابعتوه
+عايزة اشتري هدية لماما، {p} يبقى حلو جهزوهولي
+سجل اوردر باسم مدام هناء، {p}
+محتاج {p} ضروري قبل يوم {d} ينفع ابعتوه
+خلاص اتفقنا، العنوان {c} والتليفون معاك
+انا عايز ادفع دلوقتي واخلص الشراء
+لو فاضل قطعة احجزهالي حالا
+!عايز واحد
+!ايوه هو ده اللي في الصورة عايزاه
+!بكام؟ مش مهم هاخد تلاتة
+!كنت لاغي الاوردر بس رجعت في كلامي، ابعتوه تاني من جديد
+!مش عايز الاحمر، هاتلي الابيض واعمل الاوردر
+!زي بتاع صاحبتي بالظبط، عايزة منه
+!لو طلبت النهاردة هيوصل {d}؟ طيب تمام اطلبه
+!غالي بس عاجبني، ماشي نزله
+هاتولي دستة {p} للشغل
+العرض بتاع القطعتين ده، انا هاخده
+لفهولي هدية وابعته على {c}
+عايز اوردر جديد غير القديم، المرة دي {p}
+اختي كمان عاوزة {p} اعملولها اوردر
+قولي ابعت الفلوس فين عشان اشتري {p}
+الاوردر اللي وصل حلو قوي، عايز كمان {p}
+يلا بينا ناخد الكبير
+عاوز اشتري بالجملة، خمسين قطعة {p}
+اول ما ينزل المقاس بتاعي اطلبهولي
+# msa
+أرغب في طلب {p}
+أريد شراء {p} مع التوصيل إلى {c}
+يرجى تسجيل طلب جديد باسمي: {p}
+سآخذ قطعتين من {p}، والدفع عند الاستلام
+أود إتمام عملية الشراء الآن
+من فضلكم أضيفوا {p} إلى سلتي وأكملوا الطلب
+أحتاج إلى {p} قبل يوم {d}، أرجو تجهيزه
+قررت الشراء، أرسلوا لي رابط الدفع
+أعيدوا إرسال نفس الطلب السابق كطلب جديد
+احجزوا لي {p} وسأستلمه من الفرع
+السعر مناسب، أؤكد الطلب
+أريد عشر قطع من {p} لشركتنا
+أطلب لوالدتي {p} مغلفاً كهدية
+نعم، أوافق على العرض وأريد شراءه
+هل يمكنكم إرسال {p} إلى منزلي في {c}؟ أريد شراءه اليوم
+أود طلب المقاس الكبير باللون الأسود
+!أريد واحداً
+!هذا هو المنتج الذي في الصورة، أريده
+!كم الثمن؟ لا بأس، سآخذ ثلاثة
+!ألغيت طلبي بالخطأ وأريد أن أطلب المنتج مجدداً
+!لا أريد الأزرق، بل الأسود، سجلوا الطلب
+!إن كان سيصل يوم {d} إذا طلبت الآن فاطلبوه لي
+!سعره مرتفع قليلاً، لكنني سأشتريه
+!أريد مثل الذي اشترته صديقتي تماماً
+وصل طلبي الأول وأعجبني، وأريد الآن طلب {p} أيضاً
+أريد الاستفادة من عرض القطعتين، سجلوني فيه
+أكتب إليكم لشراء {p}، وعنواني في {c}
+لنعتمد الحجم الأكبر، تفضلوا بتجهيز الفاتورة
+كيف أدفع ثمن {p}؟ أريد إنهاء الشراء
+ابدؤوا بتجهيز طلبيتي: {p} وعدد القطع أربع
+أختي تريد {p} كذلك، افتحوا لها طلباً
+عند توفر مقاسي اشتروه لي مباشرة
+اخترت {p} بعد تفكير طويل، أرجو شحنه لي
+خذوا بياناتي لتسجيل طلب شراء
+أرغب بشراء كمية كبيرة من {p} للمتجر
+لقد حسمت أمري، سأقتني {p}
+# en
+I want to order {p}
+Can I get {p} in large please
+I'd like to buy two of these
+Add {p} to my cart and check out
+Please place an order for {p}, deliver to {c}
+I'll take it, cash on delivery
+Send me the payment link, I'm ready to buy
+Reserve {p} for me, I'll pick it up tomorrow
+Same order as last time please
+Need {p} before {d}, put me down for one
+ok deal, ship it to my address in {c}
+Book one black and one white for me
+I've decided, going with the bigger one
+My sister wants {p} too, make an order for her
+We need 50 pieces of {p} for our office
+gift wrap {p} and send it to my mom
+Sign me up for the 2 for 1 deal
+Purchase {p}, paying by card
+How do I pay? I want to finish buying {p}
+Get me a dozen {p}
+!I want it
+!yeah that one in the picture, I'll have it
+!how much? whatever, give me three
+!I cancelled by mistake, please order it again for me
+!not the blue one, the black. go ahead and order it
+!if I order now does it come {d}? ok then do it
+!bit pricey but fine, let's go
+!same as my friend got, one for me too
+My first order was great so now I want to buy {p} as well
+as soon as my size is back, buy it for me
+Start a new order under the name Omar
+Could you set up a purchase of {p} for me today
+price is good. confirmed, go ahead
+One {p}, size medium, delivery to {c}
+I am going to buy {p} from you now
+Take my order please: {p}, quantity 4
+# mix
+ابي اطلب {ep} please
+عايز order جديد {p}
+hi ابغى اشتري {ep} size medium
+add {p} للسلة و checkout
+خلاص I'll take it والدفع cash
+3ayez atlob {ep}
+abgha ashtery {ep} law sama7t
+confirm الطلب و ارسلوا payment link
+ممكن تعملي reserve لـ{p} وهعدي استلمه
+2 pieces من {p} delivery على {c}
+send me {ep} على {c} pls
+نفس ال order القديم repeat it please
+ابي ال bundle offer حق القطعتين
+ok تمام السعر good ابعتوه
+3awza {ep} abl youm {d}
+buy {ep} هدية with gift wrap لو سمحتي
+i need {p} ضروري قبل {d} احجزوه
+abi wa7da soda w wa7da baitha
+!i want واحد
+!hatha elly bel soora abeeh
+!kam el se3r? mesh mohem hakhod talata
+!not الازرق، الاسود please واطلبوه
+!cancelled بالغلط، ابي اطلبه again
+!lw talabt now ywsl {d}? tamam otlobo
+!expensive شوي بس ok نزلوه
+!zay beta3 sa7bety, 3ayza wa7ed
+el order el awel 7elw awy, 3ayez kaman {ep}
+my sister كمان عايزة {p} اعملولها order
+large size اسود، place the order
+هشتري {ep} online دلوقتي ابعت اللينك
+decided خلاص هاخد الكبير
+sajjel talab jadeed {ep} tawseel {ec}
+wholesale 50 قطعة {p} للشركة نبي نشتري
+pay on delivery ينفع؟ هاخد {p}
+khalas ettafa2na, eb3ato 3ala {ec}
+when my size available اطلبه لي directly
